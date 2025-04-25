@@ -1,1 +1,1 @@
-Welcome to the photopin wiki!
+[Commit Convention](https://github.com/Survival-Cartel/photopin/wiki/Commit-Convention)
