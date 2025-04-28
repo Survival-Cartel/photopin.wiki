@@ -5,10 +5,9 @@ Photopin 프로젝트를 진행하기 위한 안내 사항이 정리되어 있�
 
 ## 📌 Project Management
 - [Project Task Guides](https://github.com/Survival-Cartel/photopin/wiki/Project-Task-Guides)
+- [기획서](https://github.com/Survival-Cartel/photopin/wiki/기획서)
 
 ## 💻 Code
 - [Commit Guides](https://github.com/Survival-Cartel/photopin/wiki/Commit-Guides)
 - [Pull Request Guides](https://github.com/Survival-Cartel/photopin/wiki/Pull-Request-Guides)
-- [기획서](https://github.com/Survival-Cartel/photopin/wiki/기획서)
-
 
